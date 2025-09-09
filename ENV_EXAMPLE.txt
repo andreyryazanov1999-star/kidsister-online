@@ -1,0 +1,9 @@
+# Переименуйте этот файл в .env в локальной среде, на продакшене задайте переменные в панели хостинга
+SMTP_HOST=smtp.mail.ru
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=kidsister.online@mail.ru
+SMTP_PASS=app_password_here
+MAIL_FROM="KIDSISTER Заявки" <kidsister.online@mail.ru>
+MAIL_TO=kidsister.online@mail.ru
+PORT=3002
